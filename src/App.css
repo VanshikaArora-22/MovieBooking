@@ -1,0 +1,337 @@
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10101c;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 60px;
+    background: #1c1c2e;
+}
+
+.logo {
+    font-size: 28px;
+}
+
+.logo span {
+    color: #ff4757;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff4757;
+}
+
+.login-btn {
+    padding: 10px 25px;
+    background: #ff4757;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: #e84150;
+}
+
+
+/* =========================
+   MOVIE DETAILS
+========================= */
+
+.movie-details {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 50px 80px;
+}
+
+.movie-poster img {
+    width: 220px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.movie-info h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.movie-info p {
+    margin: 12px 0;
+    color: #ccc;
+}
+
+.genre {
+    color: #ff4757 !important;
+}
+
+.cinema-info {
+    margin-top: 25px;
+    padding: 20px;
+    background: #1c1c2e;
+    border-radius: 10px;
+}
+
+.cinema-info h3 {
+    color: #ff4757;
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   SEAT SELECTION SECTION
+========================= */
+
+.seat-section {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #1c1c2e;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.seat-section > h1 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 28px;
+}
+
+
+/* SCREEN DESIGN */
+
+.screen {
+    width: 80%;
+    margin: 0 auto 50px;
+    padding: 13px;
+    text-align: center;
+    background: #ddd;
+    color: #111;
+    border-radius: 50% 50% 5px 5px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    box-shadow: 0 5px 20px rgba(255, 255, 255, 0.3);
+}
+
+
+/* =========================
+   SEAT CATEGORIES
+========================= */
+
+.category {
+    margin-bottom: 40px;
+}
+
+.category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.category-header h2 {
+    font-size: 21px;
+}
+
+.category-header p {
+    color: #ffb142;
+    font-weight: bold;
+}
+
+
+/* =========================
+   SEATS
+========================= */
+
+.seats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.seat {
+    width: 65px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #33334a;
+    border: 1px solid #777;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.seat:hover {
+    background: #454565;
+    transform: scale(1.05);
+}
+
+.seat input {
+    display: none;
+}
+
+
+/* SELECTED SEAT */
+
+.seat.selected {
+    background: #2ecc71;
+    color: #111;
+    font-weight: bold;
+    border-color: #2ecc71;
+}
+
+
+/* =========================
+   BOOKING SUMMARY
+========================= */
+
+.summary {
+    margin-top: 35px;
+    padding: 25px;
+    background: #292940;
+    border-radius: 12px;
+    border: 1px solid #555;
+    animation: appear 0.3s ease;
+}
+
+.summary h2 {
+    color: #ffb142;
+    margin-bottom: 18px;
+}
+
+.summary p {
+    margin: 12px 0;
+    color: #ddd;
+    font-size: 16px;
+}
+
+
+/* SUMMARY ANIMATION */
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .movie-details {
+        padding: 30px 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .movie-poster img {
+        width: 190px;
+        height: 280px;
+    }
+
+    .seat-section {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .category-header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .seat {
+        width: 50px;
+        height: 45px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .movie-info h1 {
+        font-size: 26px;
+    }
+
+    .seats {
+        gap: 10px;
+    }
+
+    .seat {
+        width: 43px;
+        height: 40px;
+    }
+
+}
